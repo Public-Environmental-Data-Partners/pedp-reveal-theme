@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-testing/
+pedp_reveal_theme.egg-info/
+
+# Build artifacts
+.sass-cache/
+test-quarto_files/
+test-quarto.html
+test-vanilla.html
+pedp.css
+*.pdf
+
+# OS/Editor
+.DS_Store
+*.~undo-tree~
+
+# Dependencies
+node_modules/
+
+# Assets (loaded from CDN, keep locally for development)
+assets/
+assets-old/
