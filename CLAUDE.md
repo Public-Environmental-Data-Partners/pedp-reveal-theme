@@ -31,6 +31,9 @@ Tests use Playwright and expect Quarto preview running on `localhost:7663`.
 
 ## Architecture
 
+### Brand Identity
+- `_brand.yml` - Quarto brand definition (colors, typography, logos)
+
 ### Theme Files (Keep Synchronized)
 - `pedp-quarto.scss` - Quarto version (self-contained, uses Quarto SCSS sections)
 - `pedp-reveal-theme.scss` - Vanilla version (requires Reveal.js mixins)
@@ -45,5 +48,83 @@ Tests use Playwright and expect Quarto preview running on `localhost:7663`.
 
 - **Dual maintenance**: Changes to styling should be applied to both `pedp-quarto.scss` and `pedp-reveal-theme.scss`
 - **Quarto SCSS sections**: Use `/*-- scss:defaults --*/` and `/*-- scss:rules --*/` markers in Quarto version
+- **Theme layering**: Quarto uses `theme: [default, brand, pedp-quarto.scss]` - custom SCSS has highest priority
 - **Slide dimensions**: 1920x1080, margin 0.1, center: false (left-aligned)
-- **Color palette**: Background #F5F3F0, Text #4A4A4A, Link/Accent #71A895
+
+## Brand Identity
+
+### Color Palette
+| Name | Hex | Usage |
+|------|-----|-------|
+| offblack | #42413D | Headings, primary text |
+| muted-brown | #6D6659 | Secondary text, numbers (Source Serif 4) |
+| dark-green | #324A3D | Content text on green backgrounds |
+| light-green | #C4EDAC | Accent boxes, card backgrounds |
+| medium-green | #7AC473 | Links, accents, highlights |
+| beige | #EBE4DB | Card/tile backgrounds |
+| offwhite | #FFFCF8 | Slide backgrounds |
+| warm-beige | #DFD7CB | Dividers, subtle elements |
+
+### Typography
+- **Figtree** (Google Fonts): Headings (600 weight), Body (500 weight)
+- **Source Serif 4** (Google Fonts): Numbers, subtitles, emphasis (italic)
+
+### Layout Classes
+- `.accent-box` - Colored background boxes (`.green`, `.blue`, `.green-medium` modifiers)
+- `.numbered-item` - Numbered content blocks with Source Serif 4 numbers
+- `.numbered-grid` - 4-column grid of numbered items
+- `.numbered-grid-2` - 2-column grid variant
+- `.card` - Beige background content cards
+- `.timeline` - Horizontal timeline with dots
+- `.timeline-horizontal` - Timeline with arrow and vertical markers
+- `.challenges-panel` - Green panel with bullet list
+- `.legend` - Color key for data visualizations
+- `.contact-info` - Contact information block
+- `.section-divider` - Full-slide section heading
+- `.footer-bar` - Title slide footer with presenter info
+- `.logo-corner-beige` - Positioned beige icon in top-right
+
+## Visualizations
+
+### Observable Plot (Quarto)
+The `test-quarto.qmd` file demonstrates using Observable Plot with PEDP colors:
+
+```javascript
+pedpColors = ({
+  offblack: '#42413D',
+  mutedBrown: '#6D6659',
+  darkGreen: '#324A3D',
+  lightGreen: '#C4EDAC',
+  mediumGreen: '#7AC473',
+  beige: '#EBE4DB',
+  offwhite: '#FFFCF8',
+  accentBlue: '#7CA9D8'
+})
+
+Plot.plot({
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    background: pedpColors.offwhite
+  },
+  marks: [
+    Plot.barY(data, {fill: pedpColors.mediumGreen})
+  ]
+})
+```
+
+### Chart.js Library (Vanilla)
+`pedp-viz.js` provides PEDP-styled defaults for Chart.js:
+
+```javascript
+// Apply PEDP theme globally
+PEDP.applyChartJsTheme();
+
+// Create styled charts
+PEDP.createBarChart(container, data);
+PEDP.createLineChart(container, data);
+PEDP.createDoughnutChart(container, data);
+
+// Access colors
+PEDP.colors.categorical  // Array of 8 chart colors
+PEDP.colors.sequentialGreen  // Gradient scale
+```
