@@ -1,0 +1,89 @@
+# PEDP Brand Identity
+# Based on the Public Environmental Data Partners visual identity
+# See: https://screening-tools.com/blog/blog-post-new-identity
+
+meta:
+  name:
+    short: PEDP
+    full: Public Environmental Data Partners
+  link:
+    home: https://screening-tools.com
+    github: https://github.com/publicenvironmentaldata
+
+logo:
+  images:
+    logo-horizontal:
+      path: assets/01_Logos/PEDP Logo/PEDP_logo_Offblack.svg
+      alt: PEDP Logo
+    logo-horizontal-light:
+      path: assets/01_Logos/PEDP Logo/PEDP_logo_Offwhite.svg
+      alt: PEDP Logo (light)
+    logo-vertical:
+      path: assets/01_Logos/PEDP Logo/PEDP_logo_vertical_Offblack.svg
+      alt: PEDP Logo (vertical)
+    icon:
+      path: assets/01_Logos/PEDP Icon/PEDP_icon_Offblack.svg
+      alt: PEDP Icon
+    icon-beige:
+      path: assets/01_Logos/PEDP Icon/PEPD_icon_Beige.svg
+      alt: PEDP Icon (beige)
+  small: icon
+  medium:
+    light: logo-horizontal
+    dark: logo-horizontal-light
+  large: logo-vertical
+
+color:
+  palette:
+    # Primary brand colors (from PowerPoint template)
+    offblack: "#42413D"
+    muted-brown: "#6D6659"
+    dark-green: "#324A3D"
+    light-green: "#C4EDAC"
+    medium-green: "#7AC473"
+    beige: "#EBE4DB"
+    offwhite: "#FFFCF8"
+    warm-beige: "#DFD7CB"
+
+    # Bootstrap color aliases for compatibility
+    green: "#7AC473"
+    teal: "#324A3D"
+
+  # Semantic color assignments
+  foreground: offblack
+  background: offwhite
+  primary: medium-green
+  secondary: muted-brown
+  tertiary: beige
+  success: medium-green
+  info: dark-green
+  warning: "#E8B563"
+  danger: "#D88888"
+  light: offwhite
+  dark: offblack
+
+typography:
+  fonts:
+    - family: Figtree
+      source: google
+      weight: [300, 400, 500, 600, 700]
+      style: [normal, italic]
+    - family: Source Serif 4
+      source: google
+      weight: [400, 600]
+      style: [normal, italic]
+  base:
+    family: Figtree
+    weight: 500
+    size: 1rem
+    line-height: 1.5
+  headings:
+    family: Figtree
+    weight: 600
+    line-height: 1.2
+  monospace:
+    family: Fira Code
+    size: 0.9em
+  link:
+    color: primary
+    weight: 500
