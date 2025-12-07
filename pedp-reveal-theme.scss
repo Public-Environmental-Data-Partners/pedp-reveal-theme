@@ -1,34 +1,44 @@
 /**
  * PEDP Reveal.js Theme
- * Based on the Public Environmental Data Partners slide template.
+ * Based on the Public Environmental Data Partners brand identity.
+ * Colors and typography from official brand kit.
  *
  * This SCSS file is intended to be compiled into a CSS file
  * (e.g., 'pedp.css') and used as a custom theme for Reveal.js.
  */
 
-// 1. Theme Variables
-// Based on the PEDP slide template design
-$backgroundColor: #F5F3F0; // Light beige/cream background
-$mainColor: #4A4A4A;       // Dark gray/charcoal for main text
-$linkColor: #71A895;       // Muted teal/mint for links
+// 1. Brand Color Palette (from _brand.yml)
+$offblack: #42413D;
+$muted-brown: #6D6659;
+$dark-green: #324A3D;
+$light-green: #C4EDAC;
+$medium-green: #7AC473;
+$beige: #EBE4DB;
+$offwhite: #FFFCF8;
+$warm-beige: #DFD7CB;
+
+// Semantic color assignments
+$backgroundColor: $offwhite;
+$mainColor: $offblack;
+$linkColor: $medium-green;
 $linkColorHover: darken($linkColor, 10%);
 
-// Accent colors from the template
-$accentGreenLight: #B8E6B8;  // Light green for boxes/highlights
-$accentGreenMedium: #71C5A0; // Medium green for footer bars
-$accentBlue: #7CA9D8;        // Blue accent for content boxes
-$accentPurple: #9B7FB8;      // Purple accent
-$headingColor: #4A4A4A;      // Same as main text for consistency
+// Accent colors
+$accentGreenLight: $light-green;
+$accentGreenMedium: $medium-green;
+$accentBlue: #7CA9D8;
+$accentPurple: #9B7FB8;
+$headingColor: $offblack;
+$logoColor: $muted-brown;
+$cardBackground: $beige;
 
-// Logo and icon colors
-$logoColor: #7A7568;         // Taupe/beige for logo icon
-
-// Base font family, matching the clean sans-serif style
-$mainFont: 'Inter', 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-$headingFont: 'Inter', 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+// Typography - Using Figtree (headings/body) and Source Serif 4 (numbers/emphasis)
+$mainFont: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$headingFont: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$serifFont: 'Source Serif 4', Georgia, serif;
 $headingTextShadow: none;
 $headingTextTransform: none;
-$selectionBackgroundColor: rgba(184, 230, 184, 0.5); // Light green selection
+$selectionBackgroundColor: rgba(196, 237, 172, 0.5);
 
 // Heading sizes matching the template
 $heading1Size: 3.2em;
@@ -44,22 +54,24 @@ $transitionSpeed: default;
 @import "template/settings";
 @import "template/theme";
 
-// 3. Custom Styles for PEDP look
+// 3. Google Fonts import
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+// 4. Custom Styles for PEDP look
 .reveal {
   // Main body text color and background
   background-color: $backgroundColor;
   color: $mainColor;
-  font-size: 32px; // Base font size for readability
+  font-size: 32px;
 
   // Headings
   h1, h2, h3, h4, h5, h6 {
     color: $headingColor;
-    font-weight: 700;
+    font-weight: 600;
     text-align: left;
     margin-bottom: 0.8em;
   }
 
-  // Large titles for main/title slides
   h1 {
     font-size: $heading1Size;
     line-height: 1.1;
@@ -70,7 +82,7 @@ $transitionSpeed: default;
   h2 {
     font-size: $heading2Size;
     line-height: 1.2;
-    font-weight: 700;
+    font-weight: 600;
   }
 
   h3 {
@@ -78,10 +90,16 @@ $transitionSpeed: default;
     line-height: 1.3;
   }
 
-  // Italic emphasis text (like subtitles)
+  h4 {
+    font-size: $heading4Size;
+    line-height: 1.4;
+  }
+
+  // Italic emphasis text (like subtitles) - uses Source Serif 4
   em, .subtitle {
+    font-family: $serifFont;
     font-style: italic;
-    color: darken($mainColor, 10%);
+    color: $muted-brown;
     font-size: 0.85em;
   }
 
@@ -92,7 +110,7 @@ $transitionSpeed: default;
     text-align: left;
   }
 
-  // Lists (Unordered & Ordered)
+  // Lists
   ul, ol {
     text-align: left;
     display: block;
@@ -105,7 +123,7 @@ $transitionSpeed: default;
     }
   }
 
-  // Accent boxes (like in "What we've accomplished" slides)
+  // Accent boxes
   .accent-box {
     background-color: $accentGreenLight;
     padding: 1.5em;
@@ -130,14 +148,15 @@ $transitionSpeed: default;
     }
   }
 
-  // Number boxes for numbered lists (01. 02. etc.)
+  // Numbered items - uses Source Serif 4 for numbers
   .numbered-item {
     margin-bottom: 2em;
 
     .number {
+      font-family: $serifFont;
       font-size: 2em;
       font-style: italic;
-      color: lighten($mainColor, 20%);
+      color: $muted-brown;
       margin-bottom: 0.3em;
       display: block;
     }
@@ -145,10 +164,15 @@ $transitionSpeed: default;
     h3, h4 {
       margin-top: 0;
       margin-bottom: 0.5em;
+      color: $dark-green;
+    }
+
+    p {
+      color: $dark-green;
     }
   }
 
-  // Blockquotes: Styled quote blocks
+  // Blockquotes
   blockquote {
     border-left: 5px solid $linkColor;
     padding-left: 20px;
@@ -180,12 +204,12 @@ $transitionSpeed: default;
     color: $mainColor;
   }
 
-  // Title slide specific styling
+  // Title slide styling
   .title-slide {
     text-align: left;
 
     .footer-bar {
-      background-color: $accentGreenMedium;
+      background-color: $light-green;
       padding: 1.5em 2em;
       position: absolute;
       bottom: 0;
@@ -198,15 +222,29 @@ $transitionSpeed: default;
       .presentation-info, .presenter-info {
         h4 {
           margin: 0;
-          color: $headingColor;
+          color: $dark-green;
           font-size: 0.9em;
           font-weight: 600;
+
+          &:first-child {
+            font-weight: 600;
+          }
+
+          &:last-child {
+            font-weight: 400;
+          }
         }
+      }
+
+      .divider {
+        width: 1px;
+        height: 40px;
+        background: $medium-green;
       }
     }
   }
 
-  // Logo in top-right corner (for content slides)
+  // Logo in top-right corner
   .logo-corner {
     position: absolute;
     top: 30px;
@@ -216,7 +254,54 @@ $transitionSpeed: default;
     opacity: 0.6;
   }
 
-  // Timeline/roadmap styling
+  .logo-corner-beige {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    width: 60px !important;
+    height: 50px !important;
+    opacity: 0.8;
+    object-fit: contain;
+  }
+
+  // Card component
+  .card {
+    background-color: $beige;
+    padding: 1.5em;
+    border-radius: 0;
+    margin: 0.5em 0;
+
+    h3, h4 {
+      color: $offblack;
+      margin-top: 0;
+    }
+
+    p {
+      color: $offblack;
+      font-size: 0.9em;
+    }
+  }
+
+  // Numbered grid layouts
+  .numbered-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5em;
+    align-items: start;
+
+    .numbered-item {
+      margin-bottom: 0;
+    }
+  }
+
+  .numbered-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2em;
+    align-items: start;
+  }
+
+  // Timeline styling
   .timeline {
     display: flex;
     justify-content: space-between;
@@ -263,7 +348,86 @@ $transitionSpeed: default;
     }
   }
 
-  // Grid layout for boxes (like the dataset visualization)
+  // Challenges panel
+  .challenges-panel {
+    background-color: $light-green;
+    padding: 2em;
+    border-radius: 0;
+
+    h3 {
+      font-family: $serifFont;
+      font-style: italic;
+      color: $dark-green;
+      margin-top: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.5em;
+
+      li {
+        color: $dark-green;
+        margin-bottom: 0.5em;
+      }
+    }
+  }
+
+  // Legend component
+  .legend {
+    display: flex;
+    gap: 2em;
+    margin-bottom: 1em;
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5em;
+
+      .legend-color {
+        width: 20px;
+        height: 20px;
+        border-radius: 0;
+      }
+
+      .legend-label {
+        font-size: 0.9em;
+        color: $muted-brown;
+      }
+    }
+  }
+
+  // Contact info
+  .contact-info {
+    background: $light-green;
+    padding: 2em;
+    margin-top: 2em;
+
+    p {
+      margin: 0.5em 0;
+      color: $dark-green;
+    }
+
+    a {
+      color: $dark-green;
+    }
+  }
+
+  // Section divider
+  .section-divider {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+
+    h1 {
+      font-size: 4em;
+      margin-bottom: 0.5em;
+    }
+  }
+
+  // Data grid layout
   .data-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
@@ -313,7 +477,7 @@ $transitionSpeed: default;
   }
 }
 
-// 4. Logo styling
+// 5. Logo styling
 .pedp-logo {
   fill: $logoColor;
   height: 120px;
@@ -324,15 +488,12 @@ $transitionSpeed: default;
   }
 }
 
-// 5. Quarto-specific integration helpers
-// Quarto typically injects its own wrapper classes which may need overriding
-
-// Override Quarto's default styles for better integration
+// 6. Reveal.js viewport
 .reveal-viewport {
   background: $backgroundColor;
 }
 
-// Support for Quarto columns
+// 7. Quarto columns support
 .reveal .columns .column {
   float: left;
 
@@ -345,7 +506,7 @@ $transitionSpeed: default;
   }
 }
 
-// Quarto callout blocks styling
+// 8. Quarto callout blocks
 .reveal .callout {
   border-left: 5px solid $linkColor;
   padding: 1em 1em 1em 1.5em;
@@ -375,7 +536,7 @@ $transitionSpeed: default;
   }
 }
 
-// Incremental list reveal styling
+// 9. Fragment animations
 .reveal .fragment {
   &.fade-in {
     opacity: 0;
