@@ -1,0 +1,221 @@
+---
+title: "Public Environmental Data Partners"
+subtitle: "_Preserving Public Environmental Data in a Time of Erasure_"
+author: "NAME"
+date: "DATE"
+format:
+  revealjs:
+    theme: [default, pedp-quarto.scss]
+    slide-number: false
+    transition: slide
+    background-transition: fade
+    center: false
+    width: 1920
+    height: 1080
+    margin: 0.1
+    footer: "PEDP"
+---
+
+## Federal Erasure: What we're seeing happening to climate data. {.smaller}
+
+<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+
+_Over the past 100 days, we have seen public access to federal environmental information, data, and tools rapidly stripped away._
+
+- Over 110,000 government pages have gone dark
+
+- Equity and climate tools removed: EJScreen, CEJST, CDC EJ Index, FEMA Future Risk Index, etc.
+
+- Federal efforts for environmental data collection and maintenance are under threat as staff is cut, placed on administrative leave or prevented from doing field work.
+
+## What we've accomplished to date. {.smaller .scrollable}
+
+<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+
+::: {.columns}
+::: {.column width="50%"}
+::: {.accent-box .green}
+::: {.numbered-item}
+<span class="number">01.</span>
+
+### Preserving Critical Environmental Data
+
+Preserved over 100 high-value environmental datasets and are archiving another 200, as part of 300 critical datasets identified as at risk. These resources are vital for research, public health, climate planning, and community decision-making.
+:::
+:::
+
+::: {.accent-box .green}
+::: {.numbered-item}
+<span class="number">03.</span>
+
+### Centralized Coordination Across Stakeholders
+
+Coordinated key initiatives, meetings, and workshops to reduce redundancy, streamline efforts, and shaped a unified public narrative around data as critical infrastructure. Partners include the NAS, CODE, the End of Term Archive, the Data Rescue Project, PANGAEA, and others.
+:::
+:::
+:::
+
+::: {.column width="50%"}
+::: {.accent-box .green}
+::: {.numbered-item}
+<span class="number">02.</span>
+
+### Restoring Key Environmental Data Tools
+
+Led the restoration of key federal data tools that support environmental justice and community resilience across the EPA, CDC, DOE, FEMA, and CEQ.\*
+:::
+:::
+
+::: {.accent-box .green}
+::: {.numbered-item}
+<span class="number">04.</span>
+
+### Public Engagement & Outreach
+
+Shaped the public narrative around data as essential infrastructure, with our work featured in leading outlets such as The New York Times, BBC, NPR, Bloomberg, Reuters, Grist, Forbes, and MIT Technology Review.
+:::
+:::
+:::
+:::
+
+## What we've accomplished to date. {.smaller .scrollable}
+
+<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+
+::: {.columns}
+::: {.column width="50%"}
+::: {.accent-box .blue}
+::: {.numbered-item}
+<span class="number">01.</span>
+
+### Preserving Critical Environmental Data
+
+Preserved over 100 high-value environmental datasets and are archiving another 200, as part of 300 critical datasets identified as at risk.
+:::
+:::
+:::
+
+::: {.column width="50%"}
+::: {.accent-box .blue}
+::: {.numbered-item}
+<span class="number">02.</span>
+
+### Restoring Key Environmental Data Tools
+
+Led the restoration of key federal data tools that support environmental justice and community resilience across the EPA, CDC, DOE, FEMA, and CEQ.\*
+:::
+:::
+:::
+:::
+
+## Bridging Gaps, Scaling Impact, and Meeting the Moment
+
+<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+
+::: {.timeline}
+::: {.timeline-item}
+#### Q1 2025
+
+<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+Strengthening Cross-Sector Coordination Through Convenings
+</div>
+:::
+
+::: {.timeline-item}
+#### Q2 2025
+
+<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+Expanding the Preservation Efforts and Collaborative Partnerships
+</div>
+:::
+
+::: {.timeline-item}
+#### Q3 2025
+
+<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+Building a Community-Centered Environmental Data Atlas
+</div>
+:::
+
+::: {.timeline-item}
+#### Q4 2025
+
+<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+Advancing Outreach, Communications, and Advocacy Strategies
+</div>
+:::
+:::
+
+::: {.accent-box .green style="margin-top: 2em;"}
+### _Upcoming challenges_
+
+- Ongoing Loss of Environmental Data and Tools
+- Coordination Across Archiving Efforts / Ensuring Data Findability
+- Decreased Federal Capacity Threatens Data Stability
+- Understanding the Need for Federal Involvement in Maintaining High Quality Data and Tools
+:::
+
+## {background-color="#F5F3F0"}
+
+<img src="assets/pedp-logo.svg" class="pedp-logo" alt="PEDP Logo" style="height: 150px; margin-bottom: 2em;">
+
+# Where we want to go next.
+
+_Upcoming challenges_
+
+## Thank you!
+
+<div style="background: #A8D5A8; padding: 3em 2em; margin-top: 3em;">
+✉️ email@screening-tools.com
+
+🌐 [screening-tools.com](https://screening-tools.com)
+
+💼 [Public Environmental Data Partners](#)
+</div>
+
+## Using Quarto Callouts {.smaller}
+
+<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+
+Quarto provides special callout blocks that are styled by this theme:
+
+::: {.callout-note}
+## Note
+This is a note callout with custom styling matching the PEDP theme.
+:::
+
+::: {.callout-tip}
+## Tip
+This is a tip callout using the green accent color.
+:::
+
+::: {.callout-warning}
+## Warning
+This is a warning callout with an amber accent.
+:::
+
+::: {.callout-important}
+## Important
+This is an important callout with a red accent.
+:::
+
+## Code Blocks {.smaller}
+
+<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+
+The theme includes styling for code blocks:
+
+```python
+# Example Python code
+import pandas as pd
+
+def analyze_environmental_data(dataset):
+    """Analyze environmental dataset."""
+    df = pd.read_csv(dataset)
+    return df.describe()
+
+result = analyze_environmental_data('climate_data.csv')
+print(result)
+```
+
+Inline code like `pd.read_csv()` is also styled appropriately.
