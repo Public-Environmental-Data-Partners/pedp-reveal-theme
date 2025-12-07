@@ -1,0 +1,20 @@
+{
+  "name": "pedp-reveal-theme",
+  "version": "1.0.0",
+  "description": "PEDP Quarto RevealJS presentation theme",
+  "scripts": {
+    "pdf": "quarto render test-quarto.qmd && npx decktape reveal test-quarto.html test-quarto.pdf --size 1920x1080",
+    "pdf:file": "npx decktape reveal"
+  },
+  "devDependencies": {
+    "decktape": "^3.14.0"
+  },
+  "keywords": [
+    "quarto",
+    "revealjs",
+    "presentation",
+    "theme",
+    "pedp"
+  ],
+  "license": "MIT"
+}
