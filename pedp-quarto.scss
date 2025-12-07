@@ -217,7 +217,38 @@ $selection-bg: rgba(184, 230, 184, 0.5);
     color: $mainColor;
   }
 
-  // Title slide
+  // Title slide styling for Quarto's auto-generated title slide
+  // Target the quarto-title-block which contains title metadata
+  .quarto-title-block {
+    text-align: left;
+
+    .quarto-title {
+      margin-bottom: 0.5em;
+    }
+
+    .subtitle {
+      font-family: $font-family-serif;
+      font-style: italic;
+      font-size: 1.2em;
+      color: $muted-brown;
+      margin: 0.5em 0 1em 0;
+    }
+
+    .quarto-title-authors {
+      margin-top: 2em;
+
+      .quarto-title-author {
+        font-weight: 600;
+      }
+    }
+
+    .quarto-title-meta {
+      margin-top: 1em;
+      color: $muted-brown;
+    }
+  }
+
+  // Custom title slide class (for manual title slides)
   .title-slide {
     text-align: left;
 
@@ -227,10 +258,6 @@ $selection-bg: rgba(184, 230, 184, 0.5);
     }
 
     .title-slide-content {
-      // Use margin-top negative to counteract Reveal's centering
-      margin-top: -200px;
-
-      // Image gets wrapped in p by Quarto
       p:has(.pedp-logo) {
         margin: 0;
       }
@@ -250,17 +277,19 @@ $selection-bg: rgba(184, 230, 184, 0.5);
       }
     }
 
+    // Footer bar at bottom of slide
     .footer-bar {
       background-color: $light-green;
       padding: 1.5em 2em;
-      position: fixed;
+      position: absolute;
       bottom: 0;
-      left: 0;
-      right: 0;
+      left: -10%;
+      right: -10%;
+      width: 120%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      z-index: 10;
+      z-index: 100;
 
       .presentation-info, .presenter-info {
         h4 {
@@ -470,6 +499,14 @@ $selection-bg: rgba(184, 230, 184, 0.5);
   bottom: 0 !important;
 }
 
+// Slide number - top right (default Reveal.js position)
+.reveal .slide-number {
+  font-family: $font-family-sans-serif;
+  font-size: 0.7em;
+  color: $muted-brown;
+  background: transparent;
+}
+
 // Style the global slide logo (set via logo: in YAML)
 img.slide-logo {
   position: absolute !important;
@@ -610,6 +647,26 @@ img.slide-logo {
     h1 {
       font-size: 4em;
       margin-bottom: 0.5em;
+    }
+  }
+
+  // Dark background slides (e.g. Python Visualizations section header)
+  section[data-background-color="#324A3D"] {
+    h2, h1 {
+      color: $offwhite !important;
+    }
+    p, span, div {
+      color: $light-green;
+    }
+  }
+
+  // Muted brown background slides (e.g. Observable Visualizations section header)
+  section[data-background-color="#6D6659"] {
+    h2, h1 {
+      color: $offwhite !important;
+    }
+    p, span, div {
+      color: $beige;
     }
   }
 

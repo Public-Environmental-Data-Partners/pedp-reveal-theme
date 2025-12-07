@@ -3,10 +3,16 @@ title: "Public Environmental Data Partners"
 subtitle: "_Preserving Public Environmental Data in a Time of Erasure_"
 author: "NAME"
 date: "DATE"
+title-slide-attributes:
+  data-background-color: "#FFFCF8"
 format:
   revealjs:
-    theme: [default, pedp-quarto.scss]
-    slide-number: false
+    theme:
+      - default
+      - brand
+      - pedp-quarto.scss
+    logo: "https://public-environmental-data-partners.github.io/pedp-assets/logos/PEDP%20Icon/PEPD_icon_Beige.svg"
+    slide-number: c/t
     transition: slide
     background-transition: fade
     center: false
@@ -14,11 +20,10 @@ format:
     height: 1080
     margin: 0.1
     footer: "PEDP"
+    title-slide-style: pandoc
 ---
 
-## Federal Erasure: What we're seeing happening to climate data. {.smaller}
-
-<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+## Federal Erasure: What we're seeing happening to climate data {.smaller}
 
 _Over the past 100 days, we have seen public access to federal environmental information, data, and tools rapidly stripped away._
 
@@ -28,15 +33,12 @@ _Over the past 100 days, we have seen public access to federal environmental inf
 
 - Federal efforts for environmental data collection and maintenance are under threat as staff is cut, placed on administrative leave or prevented from doing field work.
 
-## What we've accomplished to date. {.smaller .scrollable}
+## What we've accomplished to date {.smaller}
 
-<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
-
-::: {.columns}
-::: {.column width="50%"}
+::: {.numbered-grid}
 ::: {.accent-box .green}
 ::: {.numbered-item}
-<span class="number">01.</span>
+[01.]{.number}
 
 ### Preserving Critical Environmental Data
 
@@ -46,19 +48,7 @@ Preserved over 100 high-value environmental datasets and are archiving another 2
 
 ::: {.accent-box .green}
 ::: {.numbered-item}
-<span class="number">03.</span>
-
-### Centralized Coordination Across Stakeholders
-
-Coordinated key initiatives, meetings, and workshops to reduce redundancy, streamline efforts, and shaped a unified public narrative around data as critical infrastructure. Partners include the NAS, CODE, the End of Term Archive, the Data Rescue Project, PANGAEA, and others.
-:::
-:::
-:::
-
-::: {.column width="50%"}
-::: {.accent-box .green}
-::: {.numbered-item}
-<span class="number">02.</span>
+[02.]{.number}
 
 ### Restoring Key Environmental Data Tools
 
@@ -68,25 +58,32 @@ Led the restoration of key federal data tools that support environmental justice
 
 ::: {.accent-box .green}
 ::: {.numbered-item}
-<span class="number">04.</span>
+[03.]{.number}
+
+### Centralized Coordination Across Stakeholders
+
+Coordinated key initiatives, meetings, and workshops to reduce redundancy, streamline efforts, and shaped a unified public narrative around data as critical infrastructure.
+:::
+:::
+
+::: {.accent-box .green}
+::: {.numbered-item}
+[04.]{.number}
 
 ### Public Engagement & Outreach
 
-Shaped the public narrative around data as essential infrastructure, with our work featured in leading outlets such as The New York Times, BBC, NPR, Bloomberg, Reuters, Grist, Forbes, and MIT Technology Review.
-:::
+Shaped the public narrative around data as essential infrastructure, with our work featured in leading outlets such as The New York Times, BBC, NPR, Bloomberg, Reuters.
 :::
 :::
 :::
 
-## What we've accomplished to date. {.smaller .scrollable}
-
-<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+## Two-Column Layout with Blue Accent {.smaller}
 
 ::: {.columns}
 ::: {.column width="50%"}
 ::: {.accent-box .blue}
 ::: {.numbered-item}
-<span class="number">01.</span>
+[01.]{.number}
 
 ### Preserving Critical Environmental Data
 
@@ -98,7 +95,7 @@ Preserved over 100 high-value environmental datasets and are archiving another 2
 ::: {.column width="50%"}
 ::: {.accent-box .blue}
 ::: {.numbered-item}
-<span class="number">02.</span>
+[02.]{.number}
 
 ### Restoring Key Environmental Data Tools
 
@@ -108,74 +105,95 @@ Led the restoration of key federal data tools that support environmental justice
 :::
 :::
 
-## Bridging Gaps, Scaling Impact, and Meeting the Moment
+## 100+ datasets archived since January 2025 {.smaller}
 
-<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
+::: {.legend}
+::: {.legend-item}
+::: {.legend-color style="background: #7AC473;"}
+:::
+[Archived & Backed-up]{.legend-label}
+:::
 
+::: {.legend-item}
+::: {.legend-color style="background: #C4EDAC;"}
+:::
+[Archived]{.legend-label}
+:::
+:::
+
+![Data visualization](https://public-environmental-data-partners.github.io/pedp-assets/slides/Dataviz.png){width="100%" style="max-height: 70vh; object-fit: contain;"}
+
+## Bridging Gaps, Scaling Impact, and Meeting the Moment {.smaller}
+
+::: {.columns}
+::: {.column width="60%"}
 ::: {.timeline}
 ::: {.timeline-item}
-#### Q1 2025
+**Q1 2025**
 
-<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+::: {.card}
 Strengthening Cross-Sector Coordination Through Convenings
-</div>
+:::
 :::
 
 ::: {.timeline-item}
-#### Q2 2025
+**Q2 2025**
 
-<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+::: {.card}
 Expanding the Preservation Efforts and Collaborative Partnerships
-</div>
+:::
 :::
 
 ::: {.timeline-item}
-#### Q3 2025
+**Q3 2025**
 
-<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+::: {.card}
 Building a Community-Centered Environmental Data Atlas
-</div>
+:::
 :::
 
 ::: {.timeline-item}
-#### Q4 2025
+**Q4 2025**
 
-<div style="background: #E8DDD0; padding: 1em; border-radius: 8px; font-size: 0.75em;">
+::: {.card}
 Advancing Outreach, Communications, and Advocacy Strategies
-</div>
+:::
+:::
 :::
 :::
 
-::: {.accent-box .green style="margin-top: 2em;"}
-### _Upcoming challenges_
+::: {.column width="40%"}
+::: {.challenges-panel}
+**_Upcoming challenges_**
 
 - Ongoing Loss of Environmental Data and Tools
+
 - Coordination Across Archiving Efforts / Ensuring Data Findability
+
 - Decreased Federal Capacity Threatens Data Stability
+
 - Understanding the Need for Federal Involvement in Maintaining High Quality Data and Tools
 :::
+:::
+:::
 
-## {background-color="#F5F3F0"}
+## Where we want to go next. {.section-divider background-color="#FFFCF8"}
 
-<img src="assets/pedp-logo.svg" class="pedp-logo" alt="PEDP Logo" style="height: 150px; margin-bottom: 2em;">
-
-# Where we want to go next.
+![PEDP Logo](https://public-environmental-data-partners.github.io/pedp-assets/logos/PEDP%20Logo/PEDP_logo_Offblack.svg){.pedp-logo height="150px" style="margin-bottom: 2em;"}
 
 _Upcoming challenges_
 
 ## Thank you!
 
-<div style="background: #A8D5A8; padding: 3em 2em; margin-top: 3em;">
-✉️ email@screening-tools.com
+::: {.contact-info}
+email@screening-tools.com
 
-🌐 [screening-tools.com](https://screening-tools.com)
+[screening-tools.com](https://screening-tools.com)
 
-💼 [Public Environmental Data Partners](#)
-</div>
+[Public Environmental Data Partners](#)
+:::
 
 ## Using Quarto Callouts {.smaller}
-
-<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
 
 Quarto provides special callout blocks that are styled by this theme:
 
@@ -201,8 +219,6 @@ This is an important callout with a red accent.
 
 ## Code Blocks {.smaller}
 
-<img src="assets/pedp-logo.svg" class="logo-corner" alt="PEDP" width="60" height="60">
-
 The theme includes styling for code blocks:
 
 ```python
@@ -219,3 +235,810 @@ print(result)
 ```
 
 Inline code like `pd.read_csv()` is also styled appropriately.
+
+## Card Component Demo {.smaller}
+
+::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+**Data Preservation**
+
+Environmental data is being archived at multiple secure locations to ensure long-term accessibility.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**Tool Restoration**
+
+Key federal tools are being restored and maintained by partner organizations.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**Community Outreach**
+
+Public engagement efforts continue to raise awareness about data preservation needs.
+:::
+:::
+:::
+
+## Observable Visualizations {.center background-color="#6D6659"}
+
+::: {style="color: #FFFCF8; font-style: italic;"}
+Interactive charts using Observable Plot
+:::
+
+## Datasets Archived Over Time {.smaller}
+
+_Cumulative count of environmental datasets preserved since January 2025_
+
+```{ojs}
+//| echo: false
+
+// PEDP Brand Colors
+pedpColors = ({
+  offblack: '#42413D',
+  mutedBrown: '#6D6659',
+  darkGreen: '#324A3D',
+  lightGreen: '#C4EDAC',
+  mediumGreen: '#7AC473',
+  beige: '#EBE4DB',
+  offwhite: '#FFFCF8',
+  warmBeige: '#DFD7CB',
+  accentBlue: '#7CA9D8',
+  accentPurple: '#9B7FB8'
+})
+
+// Month order for x-axis
+monthOrder = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+// Sample data: datasets archived by month
+archiveData = [
+  {month: "Jan", count: 12, cumulative: 12},
+  {month: "Feb", count: 16, cumulative: 28},
+  {month: "Mar", count: 17, cumulative: 45},
+  {month: "Apr", count: 17, cumulative: 62},
+  {month: "May", count: 16, cumulative: 78},
+  {month: "Jun", count: 17, cumulative: 95},
+  {month: "Jul", count: 13, cumulative: 108},
+  {month: "Aug", count: 16, cumulative: 124},
+  {month: "Sep", count: 18, cumulative: 142},
+  {month: "Oct", count: 16, cumulative: 158},
+  {month: "Nov", count: 17, cumulative: 175},
+  {month: "Dec", count: 17, cumulative: 192}
+]
+
+Plot.plot({
+  width: 1400,
+  height: 500,
+  marginLeft: 60,
+  marginBottom: 50,
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    fontSize: "14px",
+    background: pedpColors.offwhite
+  },
+  x: {
+    label: "Month (2025)",
+    labelAnchor: "center",
+    labelOffset: 40,
+    domain: monthOrder
+  },
+  y: {
+    label: "Datasets Archived",
+    grid: true,
+    domain: [0, 200]
+  },
+  color: {
+    legend: true
+  },
+  marks: [
+    Plot.ruleY([0]),
+    Plot.barY(archiveData, {
+      x: "month",
+      y: "count",
+      fill: pedpColors.mediumGreen,
+      tip: true
+    }),
+    Plot.lineY(archiveData, {
+      x: "month",
+      y: "cumulative",
+      stroke: pedpColors.darkGreen,
+      strokeWidth: 3,
+      curve: "catmull-rom"
+    }),
+    Plot.dot(archiveData, {
+      x: "month",
+      y: "cumulative",
+      fill: pedpColors.darkGreen,
+      r: 5
+    }),
+    Plot.text(archiveData, {
+      x: "month",
+      y: "cumulative",
+      text: d => d.cumulative,
+      dy: -12,
+      fill: pedpColors.offblack,
+      fontSize: 11
+    })
+  ]
+})
+```
+
+## Data Sources by Federal Agency {.smaller}
+
+_Distribution of preserved datasets across key federal agencies_
+
+```{ojs}
+//| echo: false
+
+agencyData = [
+  {agency: "EPA", datasets: 45, category: "Environmental Protection"},
+  {agency: "NOAA", datasets: 38, category: "Climate & Weather"},
+  {agency: "DOE", datasets: 28, category: "Energy"},
+  {agency: "USGS", datasets: 22, category: "Geological Survey"},
+  {agency: "NASA", datasets: 18, category: "Earth Science"},
+  {agency: "CDC", datasets: 15, category: "Public Health"},
+  {agency: "FEMA", datasets: 12, category: "Emergency Management"},
+  {agency: "DOI", datasets: 10, category: "Interior"}
+]
+
+Plot.plot({
+  width: 1400,
+  height: 500,
+  marginLeft: 80,
+  marginRight: 40,
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    fontSize: "14px",
+    background: pedpColors.offwhite
+  },
+  x: {
+    label: "Number of Datasets",
+    grid: true
+  },
+  y: {
+    label: null
+  },
+  marks: [
+    Plot.barX(agencyData, {
+      y: "agency",
+      x: "datasets",
+      fill: pedpColors.mediumGreen,
+      sort: {y: "-x"},
+      tip: true
+    }),
+    Plot.text(agencyData, {
+      y: "agency",
+      x: "datasets",
+      text: d => d.datasets,
+      dx: 8,
+      fill: pedpColors.offblack,
+      fontSize: 13,
+      fontWeight: 600
+    }),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+## Preservation Status Overview {.smaller}
+
+_Current status of identified at-risk datasets_
+
+```{ojs}
+//| echo: false
+
+statusData = [
+  {status: "Fully Archived", count: 156, color: pedpColors.mediumGreen},
+  {status: "In Progress", count: 48, color: pedpColors.accentBlue},
+  {status: "At Risk", count: 32, color: "#E8B563"},
+  {status: "Needs Review", count: 24, color: pedpColors.mutedBrown}
+]
+
+totalDatasets = d3.sum(statusData, d => d.count)
+
+Plot.plot({
+  width: 1400,
+  height: 450,
+  marginLeft: 140,
+  marginRight: 100,
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    fontSize: "14px",
+    background: pedpColors.offwhite
+  },
+  x: {
+    label: "Number of Datasets",
+    grid: true
+  },
+  y: {
+    label: null,
+    domain: ["Fully Archived", "In Progress", "At Risk", "Needs Review"]
+  },
+  marks: [
+    Plot.barX(statusData, {
+      y: "status",
+      x: "count",
+      fill: d => d.color,
+      tip: true
+    }),
+    Plot.text(statusData, {
+      y: "status",
+      x: "count",
+      text: d => `${d.count} (${Math.round(d.count/totalDatasets*100)}%)`,
+      dx: 8,
+      fill: pedpColors.offblack,
+      fontSize: 14,
+      fontWeight: 600
+    }),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+## Monthly Preservation Activity {.smaller}
+
+_Tracking pages archived over time_
+
+```{ojs}
+//| echo: false
+
+activityData = [
+  {month: "Jan", pages: 12000},
+  {month: "Feb", pages: 18500},
+  {month: "Mar", pages: 24000},
+  {month: "Apr", pages: 31000},
+  {month: "May", pages: 42000},
+  {month: "Jun", pages: 58000},
+  {month: "Jul", pages: 72000},
+  {month: "Aug", pages: 85000},
+  {month: "Sep", pages: 95000},
+  {month: "Oct", pages: 102000},
+  {month: "Nov", pages: 108000},
+  {month: "Dec", pages: 112000}
+]
+
+Plot.plot({
+  width: 1400,
+  height: 500,
+  marginLeft: 80,
+  marginRight: 80,
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    fontSize: "14px",
+    background: pedpColors.offwhite
+  },
+  x: {
+    label: "Month (2025)",
+    domain: monthOrder
+  },
+  y: {
+    label: "Pages Archived",
+    grid: true
+  },
+  marks: [
+    Plot.areaY(activityData, {
+      x: "month",
+      y: "pages",
+      fill: pedpColors.lightGreen,
+      fillOpacity: 0.6,
+      curve: "catmull-rom"
+    }),
+    Plot.lineY(activityData, {
+      x: "month",
+      y: "pages",
+      stroke: pedpColors.mediumGreen,
+      strokeWidth: 3,
+      curve: "catmull-rom"
+    }),
+    Plot.dot(activityData, {
+      x: "month",
+      y: "pages",
+      fill: pedpColors.mediumGreen,
+      r: 6,
+      tip: true
+    }),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+## Year-over-Year Comparison {.smaller}
+
+_Quarterly archival progress: 2024 vs 2025_
+
+```{ojs}
+//| echo: false
+
+comparisonData = [
+  {quarter: "Q1", year: "2024", datasets: 25},
+  {quarter: "Q2", year: "2024", datasets: 48},
+  {quarter: "Q3", year: "2024", datasets: 72},
+  {quarter: "Q4", year: "2024", datasets: 95},
+  {quarter: "Q1", year: "2025", datasets: 45},
+  {quarter: "Q2", year: "2025", datasets: 95},
+  {quarter: "Q3", year: "2025", datasets: 142},
+  {quarter: "Q4", year: "2025", datasets: 192}
+]
+
+Plot.plot({
+  width: 1400,
+  height: 500,
+  marginLeft: 60,
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    fontSize: "14px",
+    background: pedpColors.offwhite
+  },
+  x: {
+    label: "Quarter",
+    padding: 0.3
+  },
+  y: {
+    label: "Cumulative Datasets",
+    grid: true
+  },
+  color: {
+    domain: ["2024", "2025"],
+    range: [pedpColors.mutedBrown, pedpColors.mediumGreen],
+    legend: true
+  },
+  marks: [
+    Plot.barY(comparisonData, {
+      x: "quarter",
+      y: "datasets",
+      fill: "year",
+      fx: "year",
+      tip: true
+    }),
+    Plot.ruleY([0])
+  ]
+})
+```
+
+## Data Categories at Risk {.smaller}
+
+_Environmental data domains requiring preservation attention_
+
+```{ojs}
+//| echo: false
+
+categoryData = [
+  {category: "Climate Projections", risk: 85, preserved: 62},
+  {category: "Air Quality", risk: 72, preserved: 58},
+  {category: "Water Resources", risk: 68, preserved: 45},
+  {category: "Biodiversity", risk: 65, preserved: 38},
+  {category: "Land Use", risk: 55, preserved: 42},
+  {category: "Public Health", risk: 48, preserved: 35},
+  {category: "Energy Data", risk: 42, preserved: 30}
+]
+
+Plot.plot({
+  width: 1400,
+  height: 500,
+  marginLeft: 140,
+  style: {
+    fontFamily: "Figtree, -apple-system, sans-serif",
+    fontSize: "14px",
+    background: pedpColors.offwhite
+  },
+  x: {
+    label: "Number of Datasets",
+    grid: true
+  },
+  y: {
+    label: null
+  },
+  color: {
+    domain: ["At Risk", "Preserved"],
+    range: ["#E8B563", pedpColors.mediumGreen],
+    legend: true
+  },
+  marks: [
+    Plot.barX(categoryData, {
+      y: "category",
+      x: "risk",
+      fill: "#E8B563",
+      sort: {y: "-x"},
+      tip: {format: {x: d => `${d} at risk`}}
+    }),
+    Plot.barX(categoryData, {
+      y: "category",
+      x: "preserved",
+      fill: pedpColors.mediumGreen,
+      tip: {format: {x: d => `${d} preserved`}}
+    }),
+    Plot.ruleX([0])
+  ]
+})
+```
+
+## Python Visualizations {.center background-color="#324A3D"}
+
+::: {style="color: #C4EDAC; font-style: italic;"}
+Plotly implementations with PEDP styling
+:::
+
+
+## Datasets Archived Over Time (Python) {.smaller}
+
+_Cumulative count of environmental datasets preserved since January 2025_
+
+```{python}
+#| echo: false
+
+import plotly.graph_objects as go
+from plotly.subplots import make_subplots
+import sys
+sys.path.insert(0, '.')
+from pedp_viz import COLORS, DIMENSIONS, MONTH_ORDER, get_plotly_template
+
+# Data
+archive_data = [
+    {"month": "Jan", "count": 12, "cumulative": 12},
+    {"month": "Feb", "count": 16, "cumulative": 28},
+    {"month": "Mar", "count": 17, "cumulative": 45},
+    {"month": "Apr", "count": 17, "cumulative": 62},
+    {"month": "May", "count": 16, "cumulative": 78},
+    {"month": "Jun", "count": 17, "cumulative": 95},
+    {"month": "Jul", "count": 13, "cumulative": 108},
+    {"month": "Aug", "count": 16, "cumulative": 124},
+    {"month": "Sep", "count": 18, "cumulative": 142},
+    {"month": "Oct", "count": 16, "cumulative": 158},
+    {"month": "Nov", "count": 17, "cumulative": 175},
+    {"month": "Dec", "count": 17, "cumulative": 192},
+]
+
+fig = make_subplots(specs=[[{"secondary_y": True}]])
+
+# Bar chart for monthly counts
+fig.add_trace(go.Bar(
+    x=[d["month"] for d in archive_data],
+    y=[d["count"] for d in archive_data],
+    marker_color=COLORS["medium_green"],
+    name="Monthly",
+    hovertemplate="%{x}: %{y} datasets<extra></extra>",
+))
+
+# Line chart for cumulative
+fig.add_trace(go.Scatter(
+    x=[d["month"] for d in archive_data],
+    y=[d["cumulative"] for d in archive_data],
+    mode="lines+markers+text",
+    line=dict(color=COLORS["dark_green"], width=3),
+    marker=dict(size=8, color=COLORS["dark_green"]),
+    text=[d["cumulative"] for d in archive_data],
+    textposition="top center",
+    textfont=dict(size=11, color=COLORS["offblack"]),
+    name="Cumulative",
+    hovertemplate="%{x}: %{y} total<extra></extra>",
+), secondary_y=True)
+
+fig.update_layout(
+    template=get_plotly_template(),
+    width=DIMENSIONS["full_width"],
+    height=DIMENSIONS["height"],
+    xaxis=dict(
+        categoryorder="array",
+        categoryarray=MONTH_ORDER,
+        title="Month (2025)",
+    ),
+    yaxis=dict(title="Monthly Datasets", range=[0, 25]),
+    yaxis2=dict(title="Cumulative", range=[0, 200], showgrid=False),
+    showlegend=True,
+    legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
+    margin=dict(l=60, r=60, t=40, b=50),
+)
+
+fig.show()
+```
+
+## Data Sources by Federal Agency (Python) {.smaller}
+
+_Distribution of preserved datasets across key federal agencies_
+
+```{python}
+#| echo: false
+
+import plotly.express as px
+import pandas as pd
+from pedp_viz import COLORS, DIMENSIONS, get_plotly_template
+
+agency_data = pd.DataFrame([
+    {"agency": "EPA", "datasets": 45},
+    {"agency": "NOAA", "datasets": 38},
+    {"agency": "DOE", "datasets": 28},
+    {"agency": "USGS", "datasets": 22},
+    {"agency": "NASA", "datasets": 18},
+    {"agency": "CDC", "datasets": 15},
+    {"agency": "FEMA", "datasets": 12},
+    {"agency": "DOI", "datasets": 10},
+])
+
+# Sort by datasets descending
+agency_data = agency_data.sort_values("datasets", ascending=True)
+
+fig = px.bar(
+    agency_data,
+    x="datasets",
+    y="agency",
+    orientation="h",
+    text="datasets",
+)
+
+fig.update_traces(
+    marker_color=COLORS["medium_green"],
+    textposition="outside",
+    textfont=dict(size=13, color=COLORS["offblack"], family="Figtree"),
+    hovertemplate="%{y}: %{x} datasets<extra></extra>",
+)
+
+fig.update_layout(
+    template=get_plotly_template(),
+    width=DIMENSIONS["full_width"],
+    height=DIMENSIONS["height"],
+    xaxis=dict(title="Number of Datasets", showgrid=True),
+    yaxis=dict(title=None),
+    showlegend=False,
+    margin=dict(l=80, r=60, t=40, b=50),
+)
+
+fig.show()
+```
+
+## Preservation Status Overview (Python) {.smaller}
+
+_Current status of identified at-risk datasets_
+
+```{python}
+#| echo: false
+
+import plotly.express as px
+import pandas as pd
+from pedp_viz import COLORS, DIMENSIONS, get_plotly_template
+
+status_data = pd.DataFrame([
+    {"status": "Fully Archived", "count": 156, "color": COLORS["medium_green"]},
+    {"status": "In Progress", "count": 48, "color": COLORS["accent_blue"]},
+    {"status": "At Risk", "count": 32, "color": COLORS["warning"]},
+    {"status": "Needs Review", "count": 24, "color": COLORS["muted_brown"]},
+])
+
+total = status_data["count"].sum()
+status_data["percentage"] = (status_data["count"] / total * 100).round(0).astype(int)
+status_data["label"] = status_data.apply(lambda r: f"{r['count']} ({r['percentage']}%)", axis=1)
+
+fig = px.bar(
+    status_data,
+    x="count",
+    y="status",
+    orientation="h",
+    text="label",
+    color="status",
+    color_discrete_map={
+        "Fully Archived": COLORS["medium_green"],
+        "In Progress": COLORS["accent_blue"],
+        "At Risk": COLORS["warning"],
+        "Needs Review": COLORS["muted_brown"],
+    },
+    category_orders={"status": ["Fully Archived", "In Progress", "At Risk", "Needs Review"]},
+)
+
+fig.update_traces(
+    textposition="outside",
+    textfont=dict(size=14, color=COLORS["offblack"], family="Figtree"),
+    hovertemplate="%{y}: %{x} datasets<extra></extra>",
+)
+
+fig.update_layout(
+    template=get_plotly_template(),
+    width=DIMENSIONS["full_width"],
+    height=450,
+    xaxis=dict(title="Number of Datasets", showgrid=True),
+    yaxis=dict(title=None),
+    showlegend=False,
+    margin=dict(l=140, r=100, t=40, b=50),
+)
+
+fig.show()
+```
+
+## Monthly Preservation Activity (Python) {.smaller}
+
+_Tracking pages archived over time_
+
+```{python}
+#| echo: false
+
+import plotly.graph_objects as go
+from pedp_viz import COLORS, DIMENSIONS, MONTH_ORDER, get_plotly_template
+
+activity_data = [
+    {"month": "Jan", "pages": 12000},
+    {"month": "Feb", "pages": 18500},
+    {"month": "Mar", "pages": 24000},
+    {"month": "Apr", "pages": 31000},
+    {"month": "May", "pages": 42000},
+    {"month": "Jun", "pages": 58000},
+    {"month": "Jul", "pages": 72000},
+    {"month": "Aug", "pages": 85000},
+    {"month": "Sep", "pages": 95000},
+    {"month": "Oct", "pages": 102000},
+    {"month": "Nov", "pages": 108000},
+    {"month": "Dec", "pages": 112000},
+]
+
+months = [d["month"] for d in activity_data]
+pages = [d["pages"] for d in activity_data]
+
+fig = go.Figure()
+
+# Area fill
+fig.add_trace(go.Scatter(
+    x=months,
+    y=pages,
+    fill="tozeroy",
+    fillcolor=COLORS["light_green"],
+    line=dict(color=COLORS["medium_green"], width=3),
+    mode="lines",
+    name="Pages",
+    hovertemplate="%{x}: %{y:,.0f} pages<extra></extra>",
+))
+
+# Add markers on top
+fig.add_trace(go.Scatter(
+    x=months,
+    y=pages,
+    mode="markers",
+    marker=dict(size=10, color=COLORS["medium_green"]),
+    showlegend=False,
+    hoverinfo="skip",
+))
+
+fig.update_layout(
+    template=get_plotly_template(),
+    width=DIMENSIONS["full_width"],
+    height=DIMENSIONS["height"],
+    xaxis=dict(
+        categoryorder="array",
+        categoryarray=MONTH_ORDER,
+        title="Month (2025)",
+    ),
+    yaxis=dict(title="Pages Archived", tickformat=","),
+    showlegend=False,
+    margin=dict(l=80, r=40, t=40, b=50),
+)
+
+fig.show()
+```
+
+## Year-over-Year Comparison (Python) {.smaller}
+
+_Quarterly archival progress: 2024 vs 2025_
+
+```{python}
+#| echo: false
+
+import plotly.express as px
+import pandas as pd
+from pedp_viz import COLORS, DIMENSIONS, get_plotly_template
+
+comparison_data = pd.DataFrame([
+    {"quarter": "Q1", "year": "2024", "datasets": 25},
+    {"quarter": "Q2", "year": "2024", "datasets": 48},
+    {"quarter": "Q3", "year": "2024", "datasets": 72},
+    {"quarter": "Q4", "year": "2024", "datasets": 95},
+    {"quarter": "Q1", "year": "2025", "datasets": 45},
+    {"quarter": "Q2", "year": "2025", "datasets": 95},
+    {"quarter": "Q3", "year": "2025", "datasets": 142},
+    {"quarter": "Q4", "year": "2025", "datasets": 192},
+])
+
+fig = px.bar(
+    comparison_data,
+    x="quarter",
+    y="datasets",
+    color="year",
+    barmode="group",
+    text="datasets",
+    color_discrete_map={
+        "2024": COLORS["muted_brown"],
+        "2025": COLORS["medium_green"],
+    },
+    category_orders={"quarter": ["Q1", "Q2", "Q3", "Q4"]},
+)
+
+fig.update_traces(
+    textposition="outside",
+    textfont=dict(size=12, color=COLORS["offblack"]),
+    hovertemplate="%{x} %{fullData.name}: %{y} datasets<extra></extra>",
+)
+
+fig.update_layout(
+    template=get_plotly_template(),
+    width=DIMENSIONS["full_width"],
+    height=DIMENSIONS["height"],
+    xaxis=dict(title="Quarter"),
+    yaxis=dict(title="Cumulative Datasets", showgrid=True),
+    legend=dict(
+        title=None,
+        orientation="h",
+        yanchor="bottom",
+        y=1.02,
+        xanchor="left",
+        x=0,
+    ),
+    margin=dict(l=60, r=40, t=60, b=50),
+)
+
+fig.show()
+```
+
+## Data Categories at Risk (Python) {.smaller}
+
+_Environmental data domains requiring preservation attention_
+
+```{python}
+#| echo: false
+
+import plotly.graph_objects as go
+import pandas as pd
+from pedp_viz import COLORS, DIMENSIONS, get_plotly_template
+
+category_data = pd.DataFrame([
+    {"category": "Climate Projections", "risk": 85, "preserved": 62},
+    {"category": "Air Quality", "risk": 72, "preserved": 58},
+    {"category": "Water Resources", "risk": 68, "preserved": 45},
+    {"category": "Biodiversity", "risk": 65, "preserved": 38},
+    {"category": "Land Use", "risk": 55, "preserved": 42},
+    {"category": "Public Health", "risk": 48, "preserved": 35},
+    {"category": "Energy Data", "risk": 42, "preserved": 30},
+])
+
+# Sort by risk descending
+category_data = category_data.sort_values("risk", ascending=True)
+
+fig = go.Figure()
+
+# At Risk bars
+fig.add_trace(go.Bar(
+    y=category_data["category"],
+    x=category_data["risk"],
+    name="At Risk",
+    orientation="h",
+    marker_color=COLORS["warning"],
+    hovertemplate="%{y}: %{x} at risk<extra></extra>",
+))
+
+# Preserved bars
+fig.add_trace(go.Bar(
+    y=category_data["category"],
+    x=category_data["preserved"],
+    name="Preserved",
+    orientation="h",
+    marker_color=COLORS["medium_green"],
+    hovertemplate="%{y}: %{x} preserved<extra></extra>",
+))
+
+fig.update_layout(
+    template=get_plotly_template(),
+    width=DIMENSIONS["full_width"],
+    height=DIMENSIONS["height"],
+    barmode="group",
+    xaxis=dict(title="Number of Datasets", showgrid=True),
+    yaxis=dict(title=None),
+    legend=dict(
+        orientation="h",
+        yanchor="bottom",
+        y=1.02,
+        xanchor="left",
+        x=0,
+    ),
+    margin=dict(l=140, r=40, t=60, b=50),
+)
+
+fig.show()
+```

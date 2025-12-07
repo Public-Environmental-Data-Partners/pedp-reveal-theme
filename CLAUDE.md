@@ -21,7 +21,7 @@ sass --watch pedp-reveal-theme.scss:pedp.css   # Watch mode
 
 ### Testing
 ```bash
-source .venv-testing/bin/activate   # Always activate first
+source .venv/bin/activate           # Always activate first
 python test_preview.py              # Full page validation (requires quarto preview running)
 python test_footer.py               # Footer/progress bar positioning
 python test_overflow_details.py     # Layout overflow detection
@@ -50,6 +50,76 @@ Tests use Playwright and expect Quarto preview running on `localhost:7663`.
 - **Quarto SCSS sections**: Use `/*-- scss:defaults --*/` and `/*-- scss:rules --*/` markers in Quarto version
 - **Theme layering**: Quarto uses `theme: [default, brand, pedp-quarto.scss]` - custom SCSS has highest priority
 - **Slide dimensions**: 1920x1080, margin 0.1, center: false (left-aligned)
+
+## Quarto Markdown Guidelines
+
+**Always use Quarto-flavored markdown in `.qmd` files. Avoid raw HTML.**
+
+### Preferred Patterns
+
+```markdown
+<!-- Use span classes instead of <span> tags -->
+[01.]{.number}
+
+<!-- Use div classes via fenced divs -->
+::: {.card}
+Content here
+:::
+
+<!-- Use image syntax instead of <img> tags -->
+![Alt text](path/to/image.png){width="100%" .my-class}
+
+<!-- Headings inside divs (requires blank line after :::) -->
+::: {.challenges-panel}
+### _Heading_
+
+- List item 1
+
+- List item 2
+:::
+
+<!-- Style attributes on spans/divs -->
+::: {style="color: #FFFCF8;"}
+# Heading
+:::
+```
+
+### List Spacing
+
+Quarto requires blank lines between list items for proper rendering:
+
+```markdown
+<!-- Correct -->
+- Item 1
+
+- Item 2
+
+- Item 3
+
+<!-- Incorrect - will render as single paragraph -->
+- Item 1
+- Item 2
+- Item 3
+```
+
+### Avoid Headers Inside Divs
+
+In RevealJS presentations, headers (h1-h6) inside fenced divs create unwanted nested slides. Use bold text instead:
+
+```markdown
+<!-- WRONG - creates extra slides -->
+::: {.card}
+### Card Title
+Content here
+:::
+
+<!-- CORRECT - no extra slides -->
+::: {.card}
+**Card Title**
+
+Content here
+:::
+```
 
 ## Brand Identity
 

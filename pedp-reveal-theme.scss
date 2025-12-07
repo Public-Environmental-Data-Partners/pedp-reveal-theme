@@ -204,20 +204,76 @@ $transitionSpeed: default;
     color: $mainColor;
   }
 
-  // Title slide styling
+  // Title slide styling for Quarto's auto-generated title slide
+  .quarto-title-block {
+    text-align: left;
+
+    .quarto-title {
+      margin-bottom: 0.5em;
+    }
+
+    .subtitle {
+      font-family: $serifFont;
+      font-style: italic;
+      font-size: 1.2em;
+      color: $muted-brown;
+      margin: 0.5em 0 1em 0;
+    }
+
+    .quarto-title-authors {
+      margin-top: 2em;
+
+      .quarto-title-author {
+        font-weight: 600;
+      }
+    }
+
+    .quarto-title-meta {
+      margin-top: 1em;
+      color: $muted-brown;
+    }
+  }
+
+  // Custom title slide class (for manual title slides)
   .title-slide {
     text-align: left;
+
+    > h2:first-child:empty {
+      display: none;
+    }
+
+    .title-slide-content {
+      p:has(.pedp-logo) {
+        margin: 0;
+      }
+
+      .pedp-logo {
+        height: 120px;
+        width: auto;
+        margin-bottom: 1em;
+      }
+
+      .subtitle {
+        font-family: $serifFont;
+        font-style: italic;
+        font-size: 1.4em;
+        color: $muted-brown;
+        margin: 0.5em 0 0 0;
+      }
+    }
 
     .footer-bar {
       background-color: $light-green;
       padding: 1.5em 2em;
       position: absolute;
       bottom: 0;
-      left: 0;
-      right: 0;
+      left: -10%;
+      right: -10%;
+      width: 120%;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      z-index: 100;
 
       .presentation-info, .presenter-info {
         h4 {
@@ -225,10 +281,6 @@ $transitionSpeed: default;
           color: $dark-green;
           font-size: 0.9em;
           font-weight: 600;
-
-          &:first-child {
-            font-weight: 600;
-          }
 
           &:last-child {
             font-weight: 400;
@@ -545,4 +597,40 @@ $transitionSpeed: default;
       opacity: 1;
     }
   }
+}
+
+// 10. Slide logo (Quarto's automatic logo feature)
+img.slide-logo {
+  position: absolute !important;
+  top: 30px !important;
+  right: 40px !important;
+  left: auto !important;
+  bottom: auto !important;
+  width: 60px !important;
+  height: 50px !important;
+  max-width: 60px !important;
+  max-height: 50px !important;
+  opacity: 0.8 !important;
+  object-fit: contain !important;
+}
+
+// Hide logo on title slides (they have their own large logo)
+.title-slide img.slide-logo,
+#title-slide img.slide-logo {
+  display: none !important;
+}
+
+// 11. Footer adjustments
+.reveal .footer.footer-default {
+  padding-bottom: 8px !important;
+  margin-bottom: 0 !important;
+  right: 50px !important;
+  left: auto !important;
+  text-align: right !important;
+  width: auto !important;
+}
+
+// Ensure progress bar stays at very bottom
+.reveal .progress {
+  bottom: 0 !important;
 }
